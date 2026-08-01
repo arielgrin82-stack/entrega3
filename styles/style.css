@@ -1,0 +1,187 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* =====================================
+   GOOGLE FONTS
+===================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Abel&display=swap');
+
+
+/* =====================================
+   ESTILOS GENERALES
+===================================== */
+
+.pagina {
+    font-family: 'Abel', sans-serif;
+    background-color: #F4F4F4;
+    color: #252525;
+    margin: 0;
+}
+
+
+/* =====================================
+   ENCABEZADO
+===================================== */
+
+.encabezado {
+    background-color: #183A61;
+    color: #FFFFFF;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+
+
+/* =====================================
+   TÍTULOS
+===================================== */
+
+.titulo-principal {
+    color: #FFFFFF;
+    font-size: 30px;
+    font-weight: 700;
+    text-align: left;
+}
+
+.titulo-seccion {
+    color: #183A61;
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.subtitulo {
+    color: #f1f3f5;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+
+/* =====================================
+   TEXTOS
+===================================== */
+
+.texto {
+    color: #252525;
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 1.6;
+}
+
+
+/* =====================================
+   MENÚ DE NAVEGACIÓN
+===================================== */
+
+.menu {
+    background-color: #183A61;
+    display: flex;
+    gap: 10px;
+}
+
+.enlace-menu {
+    color: #FFFFFF;
+    font-size: 17px;
+    font-weight: 700;
+    text-decoration: none;
+    margin: 10px;
+}
+
+.enlace-menu:hover {
+    color: #F2B705;
+}
+
+
+/* =====================================
+   CONTENIDO
+===================================== */
+
+.contenido {
+    padding: 20px;
+}
+
+.secciones{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.seccion {
+    background-color: #FFFFFF;
+    margin: 20px;
+    padding: 20px;
+    border: 2px solid #357ABD;
+    display: flex;
+    flex-direction: column;
+}
+
+.seccion h2{
+    margin-bottom: 10px;
+}
+
+.seccion img{
+    width: 100px;
+}
+
+
+
+/* =====================================
+   ENLACES
+===================================== */
+
+.enlace {
+    color: #245F99;
+    font-size: 17px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.enlace:hover {
+    color: #9A6500;
+}
+
+
+
+
+/* =====================================
+   PIE DE PÁGINA
+===================================== */
+
+.pie-pagina {
+    background-color: #183A61;
+    color: #FFFFFF;
+    padding: 15px;
+    text-align: center;
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.texto-pie {
+    color: #FFFFFF;
+    font-size: 15px;
+    font-weight: 400;
+}
+
+.links-footer {
+    background-color: #183A61;
+
+}
+
+.links-footer ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    padding: 10px;
+}
+
+.copyright{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
